@@ -1,0 +1,11 @@
+{
+  "name": "NPC Portraits Fix",
+  "version": "1.0.0",
+  "zip": "NPC_Portraits_Fix_by_Expand_{version}",
+  "versionFiles": [
+    "src/gamedata/scripts/dux_npc_portraits.script",
+    "src/gamedata/configs/plugins/dux_npc_portraits.ltx",
+    "src/README_EN.txt",
+    "src/README_RU.txt"
+  ]
+}
